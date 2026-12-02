@@ -178,17 +178,17 @@
     "url": "https://pds-engineering.jpl.nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/pds-engineering.jpl.nasa.gov.ico",
     "slug": "pds-engineering-jpl-nasa-gov-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.55%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "98.83%",
+    "uptimeWeek": "99.60%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "98.68%",
-    "time": 1149,
-    "timeDay": 3212,
-    "timeWeek": 5011,
-    "timeMonth": 2329,
-    "timeYear": 1201,
+    "time": 1148,
+    "timeDay": 2334,
+    "timeWeek": 4608,
+    "timeMonth": 2287,
+    "timeYear": 1200,
     "dailyMinutesDown": {
       "2025-12-03": 992,
       "2025-12-18": 381,
@@ -223,7 +223,7 @@
       "2026-10-14": 16,
       "2026-11-07": 18,
       "2026-12-01": 23,
-      "2026-12-02": 1
+      "2026-12-02": 17
     }
   },
   {
