@@ -1,7 +1,7 @@
 url: https://pds.mcp.nasa.gov/?cloudfront=no
-status: up
-code: 200
-responseTime: 1090
-lastUpdated: 2026-12-01T23:10:54.623Z
+status: down
+code: 502
+responseTime: 159
+lastUpdated: 2026-12-02T18:52:53.771Z
 startTime: 2026-11-23T15:12:48.700Z
 generator: Upptime <https://github.com/upptime/upptime>
