@@ -127,17 +127,17 @@
     "url": "https://planetarydata.org",
     "icon": "https://icons.duckduckgo.com/ip3/planetarydata.org.ico",
     "slug": "planetarydata-org-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.73%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "88.69%",
-    "uptimeMonth": "97.34%",
-    "uptimeYear": "98.61%",
-    "time": 1113,
-    "timeDay": 6565,
-    "timeWeek": 2083,
-    "timeMonth": 1634,
-    "timeYear": 1074,
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "88.63%",
+    "uptimeMonth": "97.33%",
+    "uptimeYear": "98.60%",
+    "time": 1112,
+    "timeDay": 4505,
+    "timeWeek": 1894,
+    "timeMonth": 1598,
+    "timeYear": 1072,
     "dailyMinutesDown": {
       "2025-12-21": 34,
       "2025-12-26": 95,
@@ -169,7 +169,7 @@
       "2026-12-01": 25,
       "2026-12-17": 937,
       "2026-12-16": 202,
-      "2026-12-19": 1
+      "2026-12-19": 7
     }
   },
   {
