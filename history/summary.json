@@ -127,17 +127,17 @@
     "url": "https://planetarydata.org",
     "icon": "https://icons.duckduckgo.com/ip3/planetarydata.org.ico",
     "slug": "planetarydata-org-website",
-    "status": "down",
+    "status": "up",
     "uptime": "98.73%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "88.69%",
-    "uptimeMonth": "97.34%",
-    "uptimeYear": "98.61%",
-    "time": 1108,
-    "timeDay": 3381,
-    "timeWeek": 1688,
-    "timeMonth": 1545,
-    "timeYear": 1071,
+    "uptimeDay": "99.00%",
+    "uptimeWeek": "88.56%",
+    "uptimeMonth": "97.31%",
+    "uptimeYear": "98.60%",
+    "time": 1107,
+    "timeDay": 2825,
+    "timeWeek": 1589,
+    "timeMonth": 1519,
+    "timeYear": 1070,
     "dailyMinutesDown": {
       "2025-12-21": 34,
       "2025-12-26": 95,
@@ -169,7 +169,7 @@
       "2026-12-01": 25,
       "2026-12-17": 937,
       "2026-12-16": 202,
-      "2026-12-20": 1
+      "2026-12-20": 14
     }
   },
   {
@@ -177,16 +177,16 @@
     "url": "https://pds-engineering.jpl.nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/pds-engineering.jpl.nasa.gov.ico",
     "slug": "pds-engineering-jpl-nasa-gov-website",
-    "status": "down",
+    "status": "up",
     "uptime": "98.60%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.91%",
+    "uptimeDay": "99.01%",
+    "uptimeWeek": "99.86%",
+    "uptimeMonth": "99.88%",
     "uptimeYear": "98.95%",
-    "time": 1173,
-    "timeDay": 448,
-    "timeWeek": 1340,
-    "timeMonth": 2483,
+    "time": 1174,
+    "timeDay": 679,
+    "timeWeek": 1322,
+    "timeMonth": 2452,
     "timeYear": 1220,
     "dailyMinutesDown": {
       "2025-12-21": 32,
@@ -221,7 +221,7 @@
       "2026-11-07": 18,
       "2026-12-01": 23,
       "2026-12-02": 17,
-      "2026-12-20": 0
+      "2026-12-20": 14
     }
   },
   {
