@@ -1,7 +1,7 @@
 url: https://pds-engineering.jpl.nasa.gov
-status: degraded
+status: up
 code: 200
-responseTime: 6228
-lastUpdated: 2027-01-01T20:13:08.344Z
+responseTime: 788
+lastUpdated: 2027-01-01T20:21:06.669Z
 startTime: 2025-08-27T17:17:53.712Z
 generator: Upptime <https://github.com/upptime/upptime>
